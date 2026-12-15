@@ -1,21 +1,21 @@
 # bid-blank-spotter
 
-> 标书漏填速查 —— 一个符合 `SKILL.md` 规范的 Agent 技能包。
+> Bid Blank Spotter — an Agent skill package compliant with the `SKILL.md` specification.
 
-标书出标前漏填漏项速查：五类清单逐项核，红黄绿三级报告。
+The last checkpoint before your bid goes out: scans for leftover placeholders, expired certificates, missing clauses, and blank signature blocks — then reports red/yellow/green verdicts. Check only; no rewriting.
 
-## 这个技能做什么
+## What this skill does
 
-投标文件发出前的漏填漏项速查工具。你把标书内容粘给本技能（或让它读文件），它按五类检查清单逐项核对：占位符残留、资质证照、商务条款、签署栏、格式规范，出「红/黄/绿」三级检查报告——红色是发出去就废标的漏填，黄色是扣分项，绿色是通过项。只做检查，不代写、不修改原文。
+The last checkpoint before your bid goes out: scans for leftover placeholders, expired certificates, missing clauses, and blank signature blocks — then reports red/yellow/green verdicts. Check only; no rewriting.
 
-## 用法
+## Usage
 
-把本仓库的 `SKILL.md` 作为技能定义导入你的 Agent（WorkBuddy / Claude / 其他支持 SKILL.md 规范的助手），按 SKILL.md 内的说明调用。纯本地运行，无需联网。
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
 
-## 来自
+## About
 
-一人公司自动化工厂（Davy）。同族技能均为免费开源，MIT 许可。
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
 
 ---
 
-完整能力说明见 [SKILL.md](SKILL.md)。
+See [SKILL.md](SKILL.md) for the full capability description.
